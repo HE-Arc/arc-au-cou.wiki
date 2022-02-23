@@ -28,6 +28,4 @@ Le projet Arc au cou est une api avec une interface web qui permet à l'utilisat
 - Django
 - VueJS
 
-## Références
-
 ## Délais
