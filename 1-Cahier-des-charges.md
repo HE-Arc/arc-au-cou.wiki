@@ -9,11 +9,13 @@ Le projet Arc au cou est une api avec une interface web qui permet à l'utilisat
 ## Objectifs
 
 ### Primaires
-- Générateur de sudoku
-- ORM Utilisateur et Groupe ainsi que le ranking
 - Création de l'api
-- Interface web
+   - Générateur de sudoku
+   - Vérification des sudokus
+   - Gestion des points
 - Classement des utilisateurs
+- ORM Utilisateur et Groupe ainsi que le ranking
+- Interface web
 
 ### Secondaires
 - Défi entre joueurs
