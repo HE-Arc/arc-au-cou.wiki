@@ -16,8 +16,8 @@ Le projet Arc au cou est une api avec une interface web qui permet à l'utilisat
 - Classement des utilisateurs
 
 ### Secondaires
-- Défi
-- Mise de points lors des défi
+- Défi entre joueurs
+- Mise de points lors des défis
 - Observer les défis et parier des points
 - Compétition avec cashprize
 - Développement d'une scène esport
