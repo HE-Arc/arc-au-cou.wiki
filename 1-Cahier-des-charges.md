@@ -15,7 +15,7 @@ Le projet Arc au cou est une api avec une interface web qui permet à l'utilisat
    - Gestion des points
 - Classement des utilisateurs
 - ORM Utilisateur et Groupe ainsi que le ranking
-- Interface web
+- Interface web via VueJS
 
 ### Secondaires
 - Défi entre joueurs
