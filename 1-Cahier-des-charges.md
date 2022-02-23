@@ -27,5 +27,9 @@ Le projet Arc au cou est une api avec une interface web qui permet à l'utilisat
 ## Technologies utilisées
 - Django
 - VueJS
+- Confetti-js
+
+## Références
+https://github.com/Agezao/confetti-js
 
 ## Délais
